@@ -90,8 +90,8 @@
     </div>
 
     <div class="actions">
-        <a href="">Edit</a>
-        <a href="">Delete</a>
+        <a href="update.php?id=<?php echo $row['id']; ?>">Edit</a>
+        <a href="delete.php?id=<?php echo $row['id']; ?>" >Delete</a>
     </div>
 
 </div>
@@ -136,8 +136,8 @@ while($row = mysqli_fetch_assoc($result))
     </div>
 
     <div class="actions">
-        <a href="">Edit</a>
-        <a href="">Delete</a>
+       <a href="update.php?id=<?php echo $row['id']; ?>">Edit</a>
+        <a href="delete.php?id=<?php echo $row['id']; ?>" >Delete</a>
     </div>
 
 </div>
